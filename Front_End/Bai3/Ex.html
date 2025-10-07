@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Exercise</title>
+</head>
+<body>
+    <form action="https://www.w3schools.com/action_page.php" target="_blank" method="post" autocomplete="off">
+        <h1>Đăng ký thành viên</h1>
+
+        <table>
+            <tr>
+                <td>Họ tên:</td>
+                <td>
+                    <input name="ho_ten" placeholder="Vui lòng nhập Họ tên" />
+                </td>
+            </tr>
+            <tr>
+                <td>Mật khẩu:</td>
+                <td>
+                    <input name="mat_khau" type="password" placeholder="Vui lòng nhập Mật khẩu" />
+                </td>
+            </tr>
+            <tr>
+                <td>Sở thích</td>
+                <td>
+                    <input type="checkbox" id="xem_phim" name="so_thich" value="Xem phim" />
+                    <label for="xem_phim">Xem phim</label> <br />
+                    <input type="checkbox" id="doc_sach" name="so_thich" value="Đọc sách" />
+                    <label for="doc_sach">Đọc sách</label> <br />
+                    <input type="checkbox" id="nghe_nhac" name="so_thich" value="Nghe nhạc" />
+                    <label for="nghe_nhac">Nghe nhạc</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Tuổi:</td>
+                <td>
+                    <input name="tuoi" />
+                </td>
+            </tr>
+            <tr>
+                <td>Từ khoá tìm kiếm:</td>
+                <td>
+                    <input name="tu_khoa" />
+                </td>
+            </tr>
+            <tr>
+                <td>Giới thiệu bản thân:</td>
+                <td>
+                    <textarea name="gioi_thieu" rows="10" cols="50"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>Email có thể liên hệ:</td>
+                <td>
+                    <input name="email_lh" type="email" />
+                </td>
+            </tr>
+            <tr>
+                <td>Địa chỉ web của bạn:</td>
+                <td>
+                    <input name="link" />
+                </td>
+            </tr>
+            <tr>
+                <td>Số điện thoại:</td>
+                <td>
+                    <input name="sdt" maxlength="10" />
+                </td>
+            </tr>
+            <tr>
+                <td>Các loại chọn thời gian</td>
+                <td>
+                    <h3>Ngày tháng</h3>
+                    Chọn ngày: <input type="date" /> <br />
+                    Chọn tháng: <input type="month" /> <br />
+                    Chọn tuàn: <input type="week" /> <br />
+                    <h3>Giờ</h3>
+                    Chọn giờ: <input type="time" /> <br />
+                    Chọn cả ngày - giờ: <input type="datetime" /> <br />
+                </td>
+            </tr>
+            <tr>
+                <td>Màu yêu thích:</td>
+                <td>
+                    <input name="fav_mau" type="color" />
+                </td>
+            </tr>
+            <tr>
+                <td>Bạn đang ở tỉnh thành nào:</td>
+                <td>
+                    <input name="tp" />
+                </td>
+            </tr>
+        </table>
+
+        <input type="submit" value="Gửi" />
+    </form>
+</body>
+</html>

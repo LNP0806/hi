@@ -1,0 +1,3 @@
+rubik.jpg 1457KB
+input.txt 1KB
+video.mp4 20909KB
